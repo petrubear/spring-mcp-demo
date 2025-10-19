@@ -1,0 +1,8 @@
+2025-10-18T21:05:56.408-05:00  INFO 36284 --- [mcp-demo] [main] emg.demo.mcp.McpDemoApplicationTests     : Starting McpDemoApplicationTests using Java 21.0.8 with PID 36284 (started by edison in /Users/edison/Documents/Projects/Intellij/mcp-demo)
+2025-10-18T21:05:56.409-05:00  INFO 36284 --- [mcp-demo] [main] emg.demo.mcp.McpDemoApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2025-10-18T21:05:56.762-05:00  INFO 36284 --- [mcp-demo] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-10-18T21:05:56.763-05:00  INFO 36284 --- [mcp-demo] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-10-18T21:05:56.763-05:00  INFO 36284 --- [mcp-demo] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-10-18T21:05:56.763-05:00  INFO 36284 --- [mcp-demo] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-10-18T21:05:56.764-05:00  INFO 36284 --- [mcp-demo] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-10-18T21:05:56.846-05:00  INFO 36284 --- [mcp-demo] [main] emg.demo.mcp.McpDemoApplicationTests     : Started McpDemoApplicationTests in 0.587 seconds (process running for 1.027)
